@@ -1,0 +1,5 @@
+openrgb-python
+pynput
+pystray
+pillow
+pycaw; sys_platform == "win32"
